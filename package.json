@@ -1,0 +1,1 @@
+{"name":"campusgear","version":"1.0.0","description":"CampusGear: multi-vendor marketplace for renting media and creator equipment","scripts":{"start":"node server.js"},"engines":{"node":"22.x"},"dependencies":{"better-sqlite3":"^11.5.0","express":"^4.21.0"}}
